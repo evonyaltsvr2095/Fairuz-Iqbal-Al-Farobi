@@ -1,11 +1,9 @@
-// =============================================================
+
 // 1. Tahun otomatis di footer
-// =============================================================
+
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// =============================================================
 // 2. Menu mobile
-// =============================================================
 const navToggle = document.getElementById("navToggle");
 const navLinks = document.getElementById("navLinks");
 
@@ -21,9 +19,7 @@ document.querySelectorAll(".nav__link").forEach((link) => {
   });
 });
 
-// =============================================================
 // 3. Tandai link nav aktif sesuai section yang terlihat
-// =============================================================
 const sections = document.querySelectorAll("main section[id]");
 const navLinkEls = document.querySelectorAll(".nav__link");
 
@@ -43,12 +39,10 @@ const sectionObserver = new IntersectionObserver(
 
 sections.forEach((section) => sectionObserver.observe(section));
 
-// =============================================================
 // 4. Form kontak (validasi ringan + pesan status)
 //    Catatan: form ini belum terhubung ke server/email sungguhan.
 //    Untuk pengiriman nyata, hubungkan ke layanan seperti
 //    Formspree, EmailJS, atau backend milikmu sendiri.
-// =============================================================
 const form = document.getElementById("contactForm");
 const status = document.getElementById("formStatus");
 
