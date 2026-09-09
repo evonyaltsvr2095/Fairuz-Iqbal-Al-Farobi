@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAIRUZ IQBAL — Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="nav" id="nav">
+      <a href="#home" class="nav__brand">FAIRUZ IQBAL</a>
+      <button
+        class="nav__toggle"
+        id="navToggle"
+        aria-label="Buka menu"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" class="nav__link nav__link--active" data-nav="home"
+          >Beranda</a
+        >
+        <a href="#about" class="nav__link" data-nav="about">Tentang</a>
+        <a href="#projects" class="nav__link" data-nav="projects">Proyek</a>
+        <a href="#contact" class="nav__link" data-nav="contact">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section id="home" class="hero">
+        <div class="hero__text">
+          <p class="hero__eyebrow">Web Developer</p>
+          <h1 class="hero__name">FAIRUZ IQBAL</h1>
+          <p class="hero__tagline">
+            Membangun website yang cepat, rapi, dan enak dipakai
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--solid">Lihat proyek saya</a>
+            <a href="#contact" class="btn btn--outline">Hubungi saya</a>
+          </div>
+        </div>
+        <div class="hero__portrait">
+          <div class="portrait">
+            <img
+              src="foto-profil.png"
+              alt="Foto Fairuz Iqbal"
+              class="portrait__img"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="about" class="section">
+        <div class="section__head">
+          <span class="section__index">01</span>
+          <h2 class="section__title">Tentang saya</h2>
+        </div>
+        <div class="about">
+          <p class="about__lead">
+            Saya Fairuz, seorang web developer yang fokus di front-end dan
+            back-end development. Saya senang menerjemahkan ide menjadi website
+            yang rapi, responsif, dan nyaman dipakai. Dari halaman landing page
+            sederhana sampai fitur yang lebih kompleks.
+          </p>
+          <p>
+            Saya memiliki cukup pengalaman dalam membangun website menggunakan
+            HTML, CSS, JavaScript, dan beberapa framework populer.
+          </p>
+          <ul class="about__list">
+            <li><span>Fokus</span>Front-end &amp; back-end development</li>
+            <li><span>Tools</span>VS Code, Git,</li>
+            <li><span>Domisili</span>Malang, Indonesia</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section id="projects" class="section">
+        <div class="section__head">
+          <span class="section__index">02</span>
+          <h2 class="section__title">Proyek</h2>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <div
+              class="project__media"
+              style="
+                background-image: url(&quot;project-1.png&quot;);
+                background-size: contain;
+                background-repeat: no-repeat;
+                background-position: center;
+                background-color: var(--bg-raised);
+              "
+            ></div>
+            <div class="project__body">
+              <h3 class="project__title">Kopi Ngalam</h3>
+              <p class="project__desc">
+                Landing page toko kopi dengan tampilan modern dan responsif,
+                menampilkan produk, informasi toko, dan halaman kontak.
+              </p>
+              <a href="#" class="project__link">Lihat detail</a>
+            </div>
+          </article>
+
+          <article class="project">
+            <div
+              class="project__media"
+              style="
+                background-image: url(&quot;project-2.png&quot;);
+                background-size: contain;
+                background-repeat: no-repeat;
+                background-position: center;
+                background-color: var(--bg-raised);
+              "
+            ></div>
+            <div class="project__body">
+              <h3 class="project__title">Portofolio</h3>
+              <p class="project__desc">
+                Website portofolio pribadi untuk menampilkan proyek dan
+                informasi tentang diri saya, dengan desain yang bersih dan
+                navigasi yang mudah.
+              </p>
+              <a href="#" class="project__link">Lihat detail</a>
+            </div>
+          </article>
+
+          <!-- <article class="project">
+            <div
+              class="project__media"
+              style="background: linear-gradient(135deg, #322630, #1c1219)"
+            ></div>
+            <div class="project__body">
+              <h3 class="project__title">Nama Proyek Tiga</h3>
+              <p class="project__desc">
+                Deskripsi singkat proyek: masalah yang diselesaikan dan
+                teknologi yang dipakai.
+              </p>
+              <a href="#" class="project__link">Lihat detail</a>
+            </div>
+          </article> -->
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact" class="section">
+        <div class="section__head">
+          <span class="section__index">03</span>
+          <h2 class="section__title">Kontak</h2>
+        </div>
+
+        <div class="contact">
+          <div class="contact__info">
+            <p>
+              Punya proyek, pertanyaan, atau ide kerja sama? Kirim pesan lewat
+              form ini, saya akan balas secepatnya.
+            </p>
+            <div class="contact__socials">
+              <a href="mailto:moskovpro98@gmail.com" class="social">Email</a>
+              <a
+                href="https://wa.me/6285961438827"
+                target="_blank"
+                rel="noopener"
+                class="social"
+                >WhatsApp</a
+              >
+              <!-- <a
+                href="https://linkedin.com/"
+                target="_blank"
+                rel="noopener"
+                class="social"
+                >LinkedIn</a
+              > -->
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener"
+                class="social"
+                >Instagram</a
+              >
+            </div>
+          </div>
+
+          <form id="contactForm" class="contact__form" novalidate>
+            <div class="field">
+              <label for="name">Nama lengkap</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Nama kamu"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="email@contoh.com"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="message">Pesan</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tulis pesanmu di sini..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--solid">Kirim pesan</button>
+            <p
+              class="contact__status"
+              id="formStatus"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Dibuat dengan &hearts; oleh Nama Kamu &mdash; <span id="year"></span>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
