@@ -1,4 +1,3 @@
-
 // 1. Tahun otomatis di footer
 
 document.getElementById("year").textContent = new Date().getFullYear();
@@ -39,10 +38,8 @@ const sectionObserver = new IntersectionObserver(
 
 sections.forEach((section) => sectionObserver.observe(section));
 
-// 4. Form kontak (validasi ringan + pesan status)
-//    Catatan: form ini belum terhubung ke server/email sungguhan.
-//    Untuk pengiriman nyata, hubungkan ke layanan seperti
-//    Formspree, EmailJS, atau backend milikmu sendiri.
+// 4. Form kontak — terhubung ke EmailJS
+emailjs.init("tI6PcRkuGEtgn95fG");
 const form = document.getElementById("contactForm");
 const status = document.getElementById("formStatus");
 
@@ -66,8 +63,22 @@ form.addEventListener("submit", (e) => {
     return;
   }
 
-  // Simulasi pengiriman berhasil (ganti dengan integrasi nyata)
-  status.textContent = `Terima kasih, ${name}! Pesanmu sudah tersimpan.`;
+  status.textContent = "Mengirim pesan...";
   status.style.color = "#8fae8b";
-  form.reset();
+
+  emailjs
+    .send("service_orwledl", "template_ao5miap", {
+      name: name,
+      email: email,
+      message: message,
+    })
+    .then(() => {
+      status.textContent = `Terima kasih, ${name}! Pesanmu sudah terkirim.`;
+      status.style.color = "#8fae8b";
+      form.reset();
+    })
+    .catch(() => {
+      status.textContent = "Gagal mengirim pesan. Coba lagi nanti.";
+      status.style.color = "#c9884f";
+    });
 });
